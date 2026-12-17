@@ -33,7 +33,7 @@
 
 ### Support open-source work
 
-If my tools, scripts, or Antigravity helpers save you time, consider supporting future releases:
+If my tools or scripts save you time, consider supporting future releases:
 
 [![Donate via Crypto](https://img.shields.io/badge/Donate_Crypto-USDT_%7C_TON_%7C_BTC-26A17B?style=for-the-badge&logo=tether&logoColor=white)](https://nowpayments.io/donation/hossein)
 
